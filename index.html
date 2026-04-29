@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QA Portfolio</title>
+  <meta name="description"
+    content="Portfolio of a Quality Assurance Tester detailing skills, projects, and certifications.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#hero" class="logo">Tester<span>NMPT</span></a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About & Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link nav-btn">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="section hero-section bg-dark-1">
+    <div class="container hero-content">
+      <div class="hero-text glass-card fade-in">
+        <p class="greeting">Hello, I'm Nguyễn Mai Phương Tuyền</p>
+        <h1 class="glitch" data-text="A Software Tester">A Software Tester</h1>
+        <h2>Ensuring Quality & Delivering Excellence</h2>
+        <p class="hero-desc">Passionate Quality Assurance professional dedicated to building bug-free, seamless, and
+          high-performance applications through rigorous manual and automated testing.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-graphic fade-in-right">
+        <!-- Abstract shape mapping to QA / Bugs -->
+        <div class="abstract-shape">
+          <div class="circle"></div>
+          <div class="square"></div>
+          <div class="triangle"></div>
+          <div class="glow-orb"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Skills Section -->
+  <section id="about" class="section bg-dark-2">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>About <span class="highlight">& Skills</span></h2>
+        <div class="underline"></div>
+      </div>
+      <div class="about-content grid-2-col">
+        <div class="about-text glass-card reveal-left">
+          <h3>My QA Journey</h3>
+          <p>I am a third-year Information Technology student with a strong interest in Software Quality Assurance
+            (QA)/Tester. I have a solid understanding of software testing fundamentals, including SDLC, STLC, and
+            various testing techniques such as functional, regression, and exploratory testing.</p>
+          <p>I have hands-on experience in manual testing and writing test cases. Currently, I am expanding my skills in
+            automation testing using tools like Playwright and Selenium. Through academic projects such as a karaoke
+            system, I have developed my ability to analyze requirements, design test scripts, and ensure software
+            quality.</p>
+          <p>I am seeking an internship position as a QA/Tester Engineer to apply my knowledge and grow in a
+            professional environment.</p>
+        </div>
+        <div class="skills-showcase reveal-right">
+          <div class="skill-category glass-card">
+            <h4><i class="fas fa-robot"></i> Automated Testing</h4>
+            <div class="skill-tags">
+              <span class="tag">Automated Test Scripts</span>
+              <span class="tag">GitHub Actions</span>
+              <span class="tag">Test Pipelines</span>
+            </div>
+          </div>
+          <div class="skill-category glass-card mt-1">
+            <h4><i class="fas fa-clipboard-list"></i> Manual & API Testing</h4>
+            <div class="skill-tags">
+              <span class="tag">Test Cases</span>
+              <span class="tag">Postman</span>
+              <span class="tag">JIRA</span>
+              <span class="tag">Agile/Scrum</span>
+            </div>
+          </div>
+          <div class="skill-category glass-card mt-1">
+            <h4><i class="fas fa-code"></i> Languages & Tools</h4>
+            <div class="skill-tags">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">CI/CD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section bg-dark-1">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2><span class="highlight">Projects</span></h2>
+        <div class="underline"></div>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card glass-card reveal">
+          <div class="project-image" style="background: url('./src/images/nnice_karaoke.png') center/cover no-repeat;"></div>
+          <div class="project-info">
+            <h3>NNice Karaoke System</h3>
+            <ul
+              style="list-style-position: inside; padding-left: 0; font-size: 0.9rem; margin-bottom: 1rem; color: var(--text-secondary);">
+              <li>Analyzed business requirements, including room booking, add rooms, and billing features</li>
+              <li>Designed and executed test cases for user login, room reservation, and payment processing</li>
+              <li>Performed manual testing to identify defects and ensure system stability</li>
+              <li>Documented bugs and followed Agile methodology with the development team</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tag-outline">Manual Testing</span>
+              <span class="tag-outline">Test Cases</span>
+              <span class="tag-outline">Agile</span>
+            </div>
+            <a href="https://github.com/hcmue-hmduck/WebKaraokeNNice" target="_blank" rel="noopener noreferrer"
+              class="btn btn-sm btn-outline mt-1">View Details</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section bg-dark-2">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2><span class="highlight">Certifications</span></h2>
+        <div class="underline"></div>
+      </div>
+      <div class="cert-slider-wrapper reveal-up">
+        <button class="cert-slider-btn prev" id="cert-prev">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <div class="cert-slider-viewport">
+          <div class="cert-slider-track" id="cert-track">
+            <div class="cert-item glass-card">
+              <img
+                src="./src/certs/CertificateOfCompletion_AI for Software Testers Apply AI Tools and Techniques to the Software Testing Life Cycle.png"
+                alt="AI for Software Testers" class="cert-preview-img">
+              <div class="cert-details">
+                <h3>AI for Software Testers</h3>
+                <p>AI Tools for QA Life Cycle</p>
+                <a href="./src/certs/CertificateOfCompletion_AI for Software Testers Apply AI Tools and Techniques to the Software Testing Life Cycle.pdf"
+                  target="_blank" class="btn btn-sm btn-outline mt-1 cert-btn">View Certificate</a>
+              </div>
+            </div>
+
+            <div class="cert-item glass-card">
+              <img src="./src/certs/CertificateOfCompletion_JMeter Performance and Load Testing.png"
+                alt="JMeter Performance" class="cert-preview-img">
+              <div class="cert-details">
+                <h3>JMeter Performance & Load Testing</h3>
+                <p>Software Testing Certification</p>
+                <a href="./src/certs/CertificateOfCompletion_JMeter Performance and Load Testing.pdf" target="_blank"
+                  class="btn btn-sm btn-outline mt-1 cert-btn">View Certificate</a>
+              </div>
+            </div>
+
+            <div class="cert-item glass-card">
+              <img src="./src/certs/CertificateOfCompletion_Performance Testing Foundations.png"
+                alt="Performance Testing" class="cert-preview-img">
+              <div class="cert-details">
+                <h3>Performance Testing Foundations</h3>
+                <p>Software Testing Certification</p>
+                <a href="./src/certs/CertificateOfCompletion_Performance Testing Foundations.pdf" target="_blank"
+                  class="btn btn-sm btn-outline mt-1 cert-btn">View Certificate</a>
+              </div>
+            </div>
+
+            <div class="cert-item glass-card">
+              <img src="./src/certs/CertificateOfCompletion_Programming Foundations Software TestingQA.png"
+                alt="Programming QA" class="cert-preview-img">
+              <div class="cert-details">
+                <h3>Programming Foundations: QA</h3>
+                <p>Software Testing Certification</p>
+                <a href="./src/certs/CertificateOfCompletion_Programming Foundations Software TestingQA.pdf"
+                  target="_blank" class="btn btn-sm btn-outline mt-1 cert-btn">View Certificate</a>
+              </div>
+            </div>
+
+            <div class="cert-item glass-card">
+              <img src="./src/certs/CertificateOfCompletion_SQL for Testers.png" alt="SQL for Testers"
+                class="cert-preview-img">
+              <div class="cert-details">
+                <h3>SQL for Testers</h3>
+                <p>Software Testing Certification</p>
+                <a href="./src/certs/CertificateOfCompletion_SQL for Testers.pdf" target="_blank"
+                  class="btn btn-sm btn-outline mt-1 cert-btn">View Certificate</a>
+              </div>
+            </div>
+
+            <div class="cert-item glass-card">
+              <img src="./src/certs/CertificateOfCompletion_Software Testing Foundations Test Planning.png"
+                alt="Test Planning" class="cert-preview-img">
+              <div class="cert-details">
+                <h3>Testing Foundations: Test Planning</h3>
+                <p>Software Testing Certification</p>
+                <a href="./src/certs/CertificateOfCompletion_Software Testing Foundations Test Planning.pdf"
+                  target="_blank" class="btn btn-sm btn-outline mt-1 cert-btn">View Certificate</a>
+              </div>
+            </div>
+
+            <div class="cert-item glass-card">
+              <img src="./src/certs/CertificateOfCompletion_Software Testing Foundations Test Techniques.png"
+                alt="Test Techniques" class="cert-preview-img">
+              <div class="cert-details">
+                <h3>Testing Foundations: Test Techniques</h3>
+                <p>Software Testing Certification</p>
+                <a href="./src/certs/CertificateOfCompletion_Software Testing Foundations Test Techniques.pdf"
+                  target="_blank" class="btn btn-sm btn-outline mt-1 cert-btn">View Certificate</a>
+              </div>
+            </div>
+
+            <div class="cert-item glass-card">
+              <img src="./src/certs/CertificateOfCompletion_Test Automation Foundations.png"
+                alt="Automation Foundations" class="cert-preview-img">
+              <div class="cert-details">
+                <h3>Test Automation Foundations</h3>
+                <p>Software Testing Certification</p>
+                <a href="./src/certs/CertificateOfCompletion_Test Automation Foundations.pdf" target="_blank"
+                  class="btn btn-sm btn-outline mt-1 cert-btn">View Certificate</a>
+              </div>
+            </div>
+
+            <div class="cert-item glass-card">
+              <img src="./src/certs/CertificateOfCompletion_Understanding Manual Testing.png" alt="Manual Testing"
+                class="cert-preview-img">
+              <div class="cert-details">
+                <h3>Understanding Manual Testing</h3>
+                <p>Software Testing Certification</p>
+                <a href="./src/certs/CertificateOfCompletion_Understanding Manual Testing.pdf" target="_blank"
+                  class="btn btn-sm btn-outline mt-1 cert-btn">View Certificate</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <button class="cert-slider-btn next" id="cert-next">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section bg-dark-3 contact-section">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Let's <span class="highlight">Connect</span></h2>
+        <div class="underline"></div>
+        <p class="contact-subtext">Open to QA opportunities, consulting, and building high-quality software.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-card glass-card" style="display: flex; flex-direction: column; gap: 2rem;">
+            <!-- Email -->
+            <div style="display: flex; align-items: center; gap: 1rem;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                style="margin-bottom: 0;">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <a href="mailto:tn3651760@gmail.com"
+                style="color: var(--text-primary); text-decoration: none; font-size: 1.1rem; font-weight: 500;">tn3651760@gmail.com</a>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="social-links" style="margin-top: 0;">
+              <a href="https://www.linkedin.com/in/tuyn-nguyn-0797043b9" target="_blank" rel="noopener noreferrer"
+                class="social-btn glass-btn" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+              <a href="https://github.com/Tuyn08" target="_blank" rel="noopener noreferrer" class="social-btn glass-btn"
+                aria-label="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                  </path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-container reveal-right">
+          <form class="contact-form glass-card" id="contact-form" action="https://formsubmit.co/tn3651760@gmail.com"
+            method="POST">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your Name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required
+                placeholder="How can I help you improve your software quality?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer bg-dark-1">
+    <div class="container text-center">
+      <p>&copy; 2026 NMPT
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
